@@ -4,9 +4,9 @@
   // 2. Run the SQL in setup-supabase.sql in the SQL editor (creates the table + RLS policy).
   // 3. From Project Settings → API, copy "Project URL" and "anon public" key.
   // 4. Paste them below, then set USE_SUPABASE to true.
-  const USE_SUPABASE = false;
-  const SUPABASE_URL      = "https://YOUR-PROJECT.supabase.co";
-  const SUPABASE_ANON_KEY = "YOUR-ANON-KEY";
+  const USE_SUPABASE = true;
+  const SUPABASE_URL      = "https://aicwjxeurbzgvvjztilg.supabase.co";
+  const SUPABASE_ANON_KEY = "sb_publishable_8jwd8-Yw2QNgx7Q7eAClWQ_RQPAi5AZ";
   // -------------------------------------------------------------------------
 
   const COUNTRIES = [
